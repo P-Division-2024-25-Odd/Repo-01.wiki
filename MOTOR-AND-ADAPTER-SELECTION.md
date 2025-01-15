@@ -2,8 +2,14 @@ CALCULATIONS:
 
 
 Volume of the disk=0.000063585 m^3
+
+
 volume of the slider=0.0000861 m^3
+
+
 volume of the crushing head=0.000144 m^3
+
+
 volume of nylon rod=0.00000627948 m^3
 
 
